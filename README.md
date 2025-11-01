@@ -7,6 +7,10 @@
 
 Model Context Protocol server that enables AI coding agents to see and analyze your Android app UI in real-time during development. Perfect for iterative UI refinement with Expo, React Native, Flutter, and native Android development workflows. Connect your AI agent to your running app and get instant visual feedback on UI changes.
 
+<a href="https://glama.ai/mcp/servers/@infiniV/Android-Ui-MCP">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@infiniV/Android-Ui-MCP/badge" alt="Android UI Assist Server MCP server" />
+</a>
+
 **Keywords:** android development ai agent, real-time ui feedback, expo development tools, react native ui assistant, flutter development ai, android emulator screenshot, ai powered ui testing, visual regression testing ai, mobile app development ai, iterative ui development, ai code assistant android
 
 ## Quick Demo
